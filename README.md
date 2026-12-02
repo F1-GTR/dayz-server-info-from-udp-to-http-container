@@ -1,8 +1,15 @@
 # DayZ HTTP→UDP Relay
 
+<p align="center">
+  <img src="assets/github-readme-banner.png" alt="HTTP → UDP Relay banner" width="100%">
+</p>
+
 HTTPS→UDP реле для опроса DayZ-серверов по протоколу A2S.
 
 Браузерный плагин не умеет UDP, поэтому ходит сюда по HTTPS. Контейнер уже стучится на query-порт игрового сервера.
+
+**Privacy policy** (для магазина расширений):
+[dayz-plugin-privacy.html](./dayz-plugin-privacy.html) · [PRIVACY.md](./PRIVACY.md)
 
 ## .env
 

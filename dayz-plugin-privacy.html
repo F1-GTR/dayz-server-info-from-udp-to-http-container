@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — DayZ Server Tracker</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.55;
+        color: #1a1a1a;
+        background: #f7f4ef;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+        margin: 0 0 0.35rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin: 1.75rem 0 0.5rem;
+      }
+      p,
+      li {
+        font-size: 1.02rem;
+      }
+      .meta {
+        color: #555;
+        margin-bottom: 1.5rem;
+      }
+      a {
+        color: #0b5;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy — DayZ Server Tracker</h1>
+      <p class="meta">Last updated: 2026-12-02</p>
+
+      <p>
+        This policy covers the <strong>DayZ Server Tracker</strong> browser
+        extension (Chrome / Firefox) and the open-source HTTPS→UDP relay used
+        with it.
+      </p>
+
+      <h2>Summary</h2>
+      <p>
+        The extension developer does <strong>not</strong> collect personal data
+        and does <strong>not</strong> receive analytics, advertising
+        identifiers, or account data from users of the extension.
+      </p>
+
+      <h2>What stays on your device</h2>
+      <p>
+        Settings are stored only in the browser’s local extension storage:
+      </p>
+      <ul>
+        <li>address of <strong>your</strong> HTTPS→UDP relay</li>
+        <li>
+          list of DayZ servers you added (host / query port / label)
+        </li>
+        <li>widget appearance (opacity, size, position, fields)</li>
+        <li>sites where the widget may appear</li>
+      </ul>
+
+      <h2>What leaves your browser</h2>
+      <p>
+        When you configure a relay and an active DayZ server, the extension
+        sends HTTPS/HTTP requests
+        <strong>only to the relay URL you entered</strong>. The request contains
+        the game server host and query port you configured, so the relay can
+        perform an A2S query.
+      </p>
+      <ul>
+        <li>No default relay is hard-coded.</li>
+        <li>
+          The extension developer does not operate or receive those requests
+          unless <strong>you</strong> point the extension at a relay you control
+          (or a third party you chose).
+        </li>
+        <li>
+          Website page content is not uploaded to the extension developer.
+        </li>
+      </ul>
+
+      <h2>Self-hosted relay</h2>
+      <p>
+        If you run the relay yourself, requests hit <strong>your</strong> server
+        only. This open-source project does not phone home.
+      </p>
+
+      <h2>Chrome Web Store / Firefox Add-ons disclosure</h2>
+      <ul>
+        <li>
+          Personally identifiable information:
+          <strong>not collected</strong> by the extension developer
+        </li>
+        <li>
+          Health / financial / authentication / location / web history for the
+          developer: <strong>not collected</strong>
+        </li>
+        <li>Remote code: <strong>not used</strong> by the extension</li>
+        <li>
+          User data is not sold and not used for purposes unrelated to showing
+          DayZ server status via the user’s own relay
+        </li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>
+        Issues:
+        <a
+          href="https://github.com/F1-GTR/dayz-server-info-from-udp-to-http-container/issues"
+          >GitHub Issues</a
+        >
+      </p>
+    </main>
+  </body>
+</html>
