@@ -1,0 +1,17 @@
+version: "3.3"
+
+services:
+  http-to-udp-relay:
+    build: .
+    container_name: dayz-http-to-udp-relay
+    ports:
+      - "8787:8787"
+    env_file:
+      - .env
+    environment:
+      PORT: "8787"
+      UDP_TIMEOUT_MS: "4000"
+      CORS_ORIGIN: "*"
+    volumes:
+      - ${HOST_CERT_DIR}:/certs:ro
+    restart: unless-stopped

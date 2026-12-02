@@ -1,0 +1,13 @@
+{
+  "name": "dayz-http-to-udp-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP→UDP реле для A2S-запросов к DayZ-серверам",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
